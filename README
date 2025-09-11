@@ -1,0 +1,118 @@
+# CarReservations – Entrega 1 (CRUD Carros)
+
+Aplicación de escritorio **Windows Forms (.NET Framework 4.8)** con patrón por capas (MVC “lite”):
+- **Models**: entidades y `AppDbContext` (Entity Framework 6)
+- **Services/Controllers**: lógica de negocio (validaciones, acceso EF)
+- **Views**: formularios WinForms (presentación)
+
+---
+
+## ⚙️ Requisitos
+- Visual Studio 2022 (o 2019) con .NET Framework 4.8
+- SQL Server (Express/Developer) o LocalDB
+- EF 6 (referencias ya incluidas en el proyecto)
+
+---
+
+## 🚀 Puesta en marcha (3 pasos)
+1) **Clonar/abrir** la solución `ReservaCarrosApp.sln` en Visual Studio.  
+2) **Configurar conexión** en `App.config` (ajusta tu instancia de SQL Server):
+   ```xml
+   <connectionStrings>
+     <add name="CarReservationsDb"
+          connectionString="Data Source=.\\SQLEXPRESS;Initial Catalog=CarReservationsDb;Integrated Security=True;MultipleActiveResultSets=True"
+          providerName="System.Data.SqlClient" />
+   </connectionStrings>
+   ```
+   > Si usas LocalDB: `Data Source=(localdb)\\MSSQLLocalDB`
+3) **Crear BD**
+   - Con Migrations (recomendado): `Tools → NuGet Package Manager → Package Manager Console` y ejecuta:
+     ```powershell
+     Update-Database
+     ```
+   - O con script SQL (si tu profe lo pide): ejecuta `/database/CarReservationsDb.sql` en SSMS.
+
+Ejecuta (F5). Se abrirá **Login**.
+
+---
+
+## 🔑 Credenciales de prueba
+- **Admin:** `admin@demo.com` / `Admin123!` (se crea si no existe ningún admin)
+- **Cliente:** se registra desde **Crear cuenta** en el login.
+
+---
+
+## ✅ Alcance de la Entrega 1
+- **Autenticación** (login) y **registro de clientes**.
+- **Roles**: Admin (gestiona), Cliente (limitado).
+- **CRUD de Carros** completo (Crear, Listar, Editar, Eliminar).
+- Menú principal (`frmMain`) y **Acerca de**.
+- Vistas base (sin lógica final todavía) para **Clientes, Usuarios, Reservas, Pagos** y diálogos **Seleccionar Cliente/Carro**.
+
+---
+
+## 🧱 Estructura del proyecto
+```
+ReservaCarrosApp/
+ ├─ Models/               # Entidades EF (Carro, AuthUser, etc.)
+ ├─ Data/                 # AppDbContext
+ ├─ Services/Controllers/ # Lógica de negocio (Auth, Carros, etc.)
+ ├─ Views/
+ │   ├─ Auth/ Home/ Carros/
+ │   ├─ Clientes/ Usuarios/ Reservas/ Pagos/
+ │   └─ Shared/ About/
+ ├─ Migrations/           # EF Code-First
+ ├─ App.config            # Connection string
+ └─ Program.cs            # Entrada (abre Login)
+```
+
+---
+
+## 🧪 Demo rápida
+1. Inicia sesión como **Admin**.
+2. Menú **Catálogos → Carros**: crea, edita y elimina un carro.
+3. Cierra sesión y **crea cuenta** (cliente).
+
+---
+
+## 📦 Entrega (ZIP o Repo)
+### Opción 1 – **ZIP** (individual)
+- Comprimir carpeta de la solución (sin `bin/` ni `obj/`).  
+- Incluir: `README.md`, `App.config`, `Migrations/` o `database/*.sql`, `/Docs` (diagramas).
+
+### Opción 2 – **Repo** (grupo)
+- Subir a Git. Asegurar commits de todos.
+- Crear **tag** `v0.1-entrega1` (ver comandos abajo) y **Release** con ZIP.
+
+---
+
+## 🧰 Git – comandos útiles
+```bash
+# Estado y remoto
+git status
+git remote -v
+
+# Añadir y subir cambios
+git add .
+git commit -m "Entrega 1: CRUD Carros + Login/Registro + Vistas base"
+git push origin main   # o master, según tu rama
+
+# Tag de la entrega
+git tag -a v0.1-entrega1 -m "Primera entrega del proyecto (CRUD Carros)"
+git push origin v0.1-entrega1
+```
+
+> En GitHub: **Releases → New release** → Tag `v0.1-entrega1` → título “Entrega 1 – CRUD Carros” → descripción (pega el bloque **Alcance**) → adjunta ZIP (opcional).
+
+---
+
+## 📝 Notas técnicas
+- Diseñadores WinForms sin variables locales en `InitializeComponent()` para evitar errores del Designer.
+- Hash de contraseña (SHA-256) en autenticación.
+- Diferenciación de menús por **rol** (Admin/Cliente).
+
+---
+
+## 👥 Integrantes y aportes
+- Emmanuel Lopez Villa 
+- Mateo Naranjo Giraldo 
