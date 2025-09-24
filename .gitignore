@@ -1,0 +1,25 @@
+# Visual Studio
+.vs/
+*.user
+*.suo
+*.userosscache
+*.sln.docstates
+
+# Build
+bin/
+obj/
+[Rr]elease/
+[Dd]ebug/
+out/
+
+# Packages
+packages/
+*.nupkg
+# Si usas PackageReference, mantiene /packages vacío; está bien ignorarlo.
+
+# Otros
+TestResult*/
+*.cache
+*.log
+*.dbmdl
+*.jfm
