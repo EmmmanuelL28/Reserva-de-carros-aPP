@@ -19,18 +19,18 @@ namespace ReservaCarrosApp.Views.Carros
         {
             InitializeComponent();
 
-            // Items del combo
+            
             cmbEstado.Items.AddRange(new object[] { "Disponible", "Reservado", "Mantenimiento" });
 
-            // Enganche de eventos (evita Designer)
+            
             btnGuardar.Click += btnGuardar_Click;
             btnCancelar.Click += (s, e) => this.DialogResult = DialogResult.Cancel;
 
-            // Accept/Cancel
+           
             this.AcceptButton = btnGuardar;
             this.CancelButton = btnCancelar;
 
-            // Si viene un carro para editar, cargamos datos
+            
             if (editar != null)
             {
                 txtMarca.Text = editar.Marca;

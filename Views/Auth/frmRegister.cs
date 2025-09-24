@@ -15,15 +15,14 @@ namespace ReservaCarrosApp.Views.Auth
     {
         private readonly UsersController _controller = new UsersController();
 
-        // Opcional: útil si quieres autocompletar el email en el login después del registro
         public string EmailRegistrado { get; private set; }
 
         public frmRegister()
         {
-            InitializeComponent();      // ← OBLIGATORIO: crea los controles
+            InitializeComponent();      
             this.Text = "Crear cuenta";
-            this.AcceptButton = btnRegistrar;   // Enter = Registrar
-            this.CancelButton = btnCancelar;    // Esc / Cancel = cerrar
+            this.AcceptButton = btnRegistrar;   
+            this.CancelButton = btnCancelar;    
         }
 
         private void frmRegister_Load(object sender, EventArgs e)
@@ -35,7 +34,7 @@ namespace ReservaCarrosApp.Views.Auth
         {
             try
             {
-                // Validaciones básicas (además de las del Controller)
+                
                 if (string.IsNullOrWhiteSpace(txtNombre.Text) ||
                     string.IsNullOrWhiteSpace(txtEmail.Text) ||
                     string.IsNullOrWhiteSpace(txtPassword.Text) ||
@@ -52,7 +51,7 @@ namespace ReservaCarrosApp.Views.Auth
                     return;
                 }
 
-                // Lógica de registro (tu controller ya recibe confirm)
+                
                 _controller.RegistrarCliente(
                     txtNombre.Text.Trim(),
                     txtEmail.Text.Trim(),
@@ -62,7 +61,7 @@ namespace ReservaCarrosApp.Views.Auth
 
                 EmailRegistrado = txtEmail.Text.Trim();
                 MessageBox.Show("Cuenta creada. Ya puedes iniciar sesión.", "Registro");
-                this.DialogResult = DialogResult.OK;   // cierra el form
+                this.DialogResult = DialogResult.OK;   
             }
             catch (Exception ex)
             {

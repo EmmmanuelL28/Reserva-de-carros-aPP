@@ -66,10 +66,24 @@
   <ItemGroup>
     <Compile Include="Controllers\AuthController.cs" />
     <Compile Include="Controllers\CarrosController.cs" />
+    <Compile Include="Controllers\ClientesController.cs" />
+    <Compile Include="Controllers\PagosController.cs" />
+    <Compile Include="Controllers\ReservasController.cs" />
     <Compile Include="Controllers\UsersController.cs" />
+    <Compile Include="Migrations\202509232127382_AddPagos.cs" />
+    <Compile Include="Migrations\202509232127382_AddPagos.Designer.cs">
+      <DependentUpon>202509232127382_AddPagos.cs</DependentUpon>
+    </Compile>
+    <Compile Include="Migrations\202509240839531_AddReferenciaToPagos.cs" />
+    <Compile Include="Migrations\202509240839531_AddReferenciaToPagos.Designer.cs">
+      <DependentUpon>202509240839531_AddReferenciaToPagos.cs</DependentUpon>
+    </Compile>
+    <Compile Include="Models\Pago.cs" />
     <Compile Include="Services\AuthService.cs" />
     <Compile Include="Services\CarroService.cs" />
     <Compile Include="Controllers\Security.cs" />
+    <Compile Include="Services\PagosService.cs" />
+    <Compile Include="Services\ReservasService.cs" />
     <Compile Include="Services\UserService.cs" />
     <Compile Include="Data\AppDbContext.cs" />
     <Compile Include="Migrations\202509062205296_InitialCreate.cs" />
@@ -183,6 +197,12 @@
     </Compile>
     <EmbeddedResource Include="Migrations\202509062205296_InitialCreate.resx">
       <DependentUpon>202509062205296_InitialCreate.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="Migrations\202509232127382_AddPagos.resx">
+      <DependentUpon>202509232127382_AddPagos.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="Migrations\202509240839531_AddReferenciaToPagos.resx">
+      <DependentUpon>202509240839531_AddReferenciaToPagos.cs</DependentUpon>
     </EmbeddedResource>
     <EmbeddedResource Include="Properties\Resources.resx">
       <Generator>ResXFileCodeGenerator</Generator>

@@ -18,7 +18,18 @@ namespace ReservaCarrosApp.Views.Home
         {
             InitializeComponent();
 
-            // Enganchar eventos aquí (NO en el Designer)
+            if (Authorization.IsAdmin)
+            {
+                var mniReservas = new ToolStripMenuItem("Reservas");
+                mniReservas.Click += (s, e) =>
+                {
+                    using (var f = new ReservaCarrosApp.Views.Reservas.frmReservasList())
+                        f.ShowDialog(this);
+                };
+                catalogosToolStripMenuItem.DropDownItems.Add(mniReservas);
+            }
+
+         
             this.Load += frmMain_Load;
             carrosToolStripMenuItem.Click += carrosToolStripMenuItem_Click;
             salirToolStripMenuItem.Click += (s, e) => Close();
@@ -30,7 +41,7 @@ namespace ReservaCarrosApp.Views.Home
 
         private void frmMain_Load(object sender, EventArgs e)
         {
-            // Mostrar usuario/rol en la barra de estado (si existe lblUsuario en el Designer)
+            
             var u = AppSession.CurrentUser;
             if (lblUsuario != null)
                 lblUsuario.Text = u != null
@@ -47,7 +58,7 @@ namespace ReservaCarrosApp.Views.Home
         private void cerrarSesionToolStripMenuItem_Click(object sender, EventArgs e)
         {
             AppSession.Clear();
-            Close(); // vuelve al flujo de Program.cs si lo manejas así
+            Close();
         }
     }
 }

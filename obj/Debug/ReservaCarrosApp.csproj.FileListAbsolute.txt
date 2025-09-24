@@ -20,3 +20,5 @@ C:\Users\EMMANUEL LOPEZ\Documents\Visual Studio 2022\ReservaCarrosApp\obj\Debug\
 C:\Users\EMMANUEL LOPEZ\Documents\Visual Studio 2022\ReservaCarrosApp\obj\Debug\ReservaCarrosApp.Views.Auth.frmRegister.resources
 C:\Users\EMMANUEL LOPEZ\Documents\Visual Studio 2022\ReservaCarrosApp\obj\Debug\ReservaCarrosApp.Views.Home.frmMain.resources
 C:\Users\EMMANUEL LOPEZ\Documents\Visual Studio 2022\ReservaCarrosApp\obj\Debug\ReservaCarrosApp.Views.Carros.frmCarrosList.resources
+C:\Users\EMMANUEL LOPEZ\Documents\Visual Studio 2022\ReservaCarrosApp\obj\Debug\ReservaCarrosApp.Migrations.AddPagos.resources
+C:\Users\EMMANUEL LOPEZ\Documents\Visual Studio 2022\ReservaCarrosApp\obj\Debug\ReservaCarrosApp.Migrations.AddReferenciaToPagos.resources

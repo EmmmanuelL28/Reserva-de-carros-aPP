@@ -13,7 +13,7 @@ namespace ReservaCarrosApp.Models
         [Required, MaxLength(30)] public string Marca { get; set; }
         [Required, MaxLength(30)] public string Modelo { get; set; }
         [Range(1980, 2100)] public int Anio { get; set; }
-        [Required, MaxLength(15)] public string Estado { get; set; } // Disponible|Reservado|Mantenimiento
+        [Required, MaxLength(15)] public string Estado { get; set; } 
     
     }
 }

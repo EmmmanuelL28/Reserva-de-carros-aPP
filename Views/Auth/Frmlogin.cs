@@ -21,9 +21,7 @@ namespace ReservaCarrosApp.Views.Auth
             this.Text = "Iniciar sesión";
             this.AcceptButton = btnEntrar;
 
-            // (Opcional) enganchar también por código:
-            // btnEntrar.Click += btnEntrar_Click;
-            // lnkCrearCuenta.Click += lnkCrearCuenta_Click;
+            
         }
 
         private void btnEntrar_Click(object sender, EventArgs e)
@@ -49,15 +47,14 @@ namespace ReservaCarrosApp.Views.Auth
             }
         }
 
-        // ⬇⬇⬇ ESTE es el método que falta y que pide el Designer
+       
         private void lnkCrearCuenta_Click(object sender, EventArgs e)
         {
             using (var r = new frmRegister())
             {
                 if (r.ShowDialog(this) == DialogResult.OK)
                 {
-                    // opcional: autocompletar email
-                    // txtEmail.Text = r.EmailRegistrado;
+                    
                     txtPassword.Clear();
                     txtPassword.Focus();
                 }

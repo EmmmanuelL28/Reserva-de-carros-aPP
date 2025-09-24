@@ -107,45 +107,45 @@ namespace ReservaCarrosApp.Views.Reservas
             this.cmbEstado.Name = "cmbEstado";
             this.cmbEstado.Size = new System.Drawing.Size(120, 21);
             this.cmbEstado.TabIndex = 6;
-            // lblCliente
+            
             this.lblCliente.AutoSize = true;
             this.lblCliente.Location = new System.Drawing.Point(16, 73);
             this.lblCliente.Name = "lblCliente";
             this.lblCliente.Size = new System.Drawing.Size(39, 13);
             this.lblCliente.TabIndex = 7;
             this.lblCliente.Text = "Cliente";
-            // txtBuscarCliente
+            
             this.txtBuscarCliente.Location = new System.Drawing.Point(65, 70);
             this.txtBuscarCliente.Name = "txtBuscarCliente";
             this.txtBuscarCliente.Size = new System.Drawing.Size(210, 20);
             this.txtBuscarCliente.TabIndex = 8;
-            // lblCarro
+            
             this.lblCarro.AutoSize = true;
             this.lblCarro.Location = new System.Drawing.Point(285, 73);
             this.lblCarro.Name = "lblCarro";
             this.lblCarro.Size = new System.Drawing.Size(34, 13);
             this.lblCarro.TabIndex = 9;
             this.lblCarro.Text = "Carro";
-            // txtBuscarCarro
+            
             this.txtBuscarCarro.Location = new System.Drawing.Point(325, 70);
             this.txtBuscarCarro.Name = "txtBuscarCarro";
             this.txtBuscarCarro.Size = new System.Drawing.Size(180, 20);
             this.txtBuscarCarro.TabIndex = 10;
-            // btnBuscar
+            
             this.btnBuscar.Location = new System.Drawing.Point(511, 68);
             this.btnBuscar.Name = "btnBuscar";
             this.btnBuscar.Size = new System.Drawing.Size(75, 23);
             this.btnBuscar.TabIndex = 11;
             this.btnBuscar.Text = "Buscar";
             this.btnBuscar.UseVisualStyleBackColor = true;
-            // btnRefrescar
+            
             this.btnRefrescar.Location = new System.Drawing.Point(592, 68);
             this.btnRefrescar.Name = "btnRefrescar";
             this.btnRefrescar.Size = new System.Drawing.Size(75, 23);
             this.btnRefrescar.TabIndex = 12;
             this.btnRefrescar.Text = "Refrescar";
             this.btnRefrescar.UseVisualStyleBackColor = true;
-            // dgvReservas
+            
             this.dgvReservas.AllowUserToAddRows = false;
             this.dgvReservas.AllowUserToDeleteRows = false;
             this.dgvReservas.Anchor = ((System.Windows.Forms.AnchorStyles)((((System.Windows.Forms.AnchorStyles.Top | System.Windows.Forms.AnchorStyles.Bottom)
@@ -160,7 +160,7 @@ namespace ReservaCarrosApp.Views.Reservas
             this.dgvReservas.SelectionMode = System.Windows.Forms.DataGridViewSelectionMode.FullRowSelect;
             this.dgvReservas.Size = new System.Drawing.Size(760, 330);
             this.dgvReservas.TabIndex = 13;
-            // btnNuevo
+           
             this.btnNuevo.Anchor = ((System.Windows.Forms.AnchorStyles)((System.Windows.Forms.AnchorStyles.Bottom | System.Windows.Forms.AnchorStyles.Left)));
             this.btnNuevo.Location = new System.Drawing.Point(16, 436);
             this.btnNuevo.Name = "btnNuevo";
@@ -168,7 +168,7 @@ namespace ReservaCarrosApp.Views.Reservas
             this.btnNuevo.TabIndex = 14;
             this.btnNuevo.Text = "Nueva";
             this.btnNuevo.UseVisualStyleBackColor = true;
-            // btnEditar
+          
             this.btnEditar.Anchor = ((System.Windows.Forms.AnchorStyles)((System.Windows.Forms.AnchorStyles.Bottom | System.Windows.Forms.AnchorStyles.Left)));
             this.btnEditar.Location = new System.Drawing.Point(112, 436);
             this.btnEditar.Name = "btnEditar";
@@ -176,7 +176,7 @@ namespace ReservaCarrosApp.Views.Reservas
             this.btnEditar.TabIndex = 15;
             this.btnEditar.Text = "Editar";
             this.btnEditar.UseVisualStyleBackColor = true;
-            // btnCancelarReserva
+           
             this.btnCancelarReserva.Anchor = ((System.Windows.Forms.AnchorStyles)((System.Windows.Forms.AnchorStyles.Bottom | System.Windows.Forms.AnchorStyles.Left)));
             this.btnCancelarReserva.Location = new System.Drawing.Point(208, 436);
             this.btnCancelarReserva.Name = "btnCancelarReserva";
@@ -184,7 +184,7 @@ namespace ReservaCarrosApp.Views.Reservas
             this.btnCancelarReserva.TabIndex = 16;
             this.btnCancelarReserva.Text = "Cancelar";
             this.btnCancelarReserva.UseVisualStyleBackColor = true;
-            // lblTotal
+            
             this.lblTotal.Anchor = ((System.Windows.Forms.AnchorStyles)((System.Windows.Forms.AnchorStyles.Bottom | System.Windows.Forms.AnchorStyles.Left)));
             this.lblTotal.AutoSize = true;
             this.lblTotal.Location = new System.Drawing.Point(330, 444);
@@ -192,7 +192,7 @@ namespace ReservaCarrosApp.Views.Reservas
             this.lblTotal.Size = new System.Drawing.Size(43, 13);
             this.lblTotal.TabIndex = 17;
             this.lblTotal.Text = "Total: 0";
-            // frmReservasList
+            
             this.AutoScaleDimensions = new System.Drawing.SizeF(6F, 13F);
             this.AutoScaleMode = System.Windows.Forms.AutoScaleMode.Font;
             this.ClientSize = new System.Drawing.Size(792, 478);

@@ -41,7 +41,7 @@ namespace ReservaCarrosApp.Views.Clientes
             this.btnGuardar = new System.Windows.Forms.Button();
             this.btnCancelar = new System.Windows.Forms.Button();
             this.SuspendLayout();
-            // Etiquetas
+            
             this.lblNombre.Location = new System.Drawing.Point(20, 20);
             this.lblNombre.AutoSize = true;
             this.lblNombre.Text = "Nombre";
@@ -69,7 +69,7 @@ namespace ReservaCarrosApp.Views.Clientes
             this.lblEstado.Location = new System.Drawing.Point(20, 244);
             this.lblEstado.AutoSize = true;
             this.lblEstado.Text = "Estado";
-            // Entradas
+            
             this.txtNombre.Location = new System.Drawing.Point(140, 20);
             this.txtNombre.Size = new System.Drawing.Size(260, 20);
             this.txtEmail.Location = new System.Drawing.Point(140, 48);
@@ -90,7 +90,7 @@ namespace ReservaCarrosApp.Views.Clientes
             this.cmbEstado.Items.AddRange(new object[] { "Activo", "Inactivo", "Bloqueado" });
             this.cmbEstado.Location = new System.Drawing.Point(140, 244);
             this.cmbEstado.Size = new System.Drawing.Size(260, 21);
-            // Botones
+           
             this.btnGuardar.Location = new System.Drawing.Point(224, 280);
             this.btnGuardar.Size = new System.Drawing.Size(80, 28);
             this.btnGuardar.Text = "Guardar";
@@ -99,7 +99,7 @@ namespace ReservaCarrosApp.Views.Clientes
             this.btnCancelar.Size = new System.Drawing.Size(80, 28);
             this.btnCancelar.Text = "Cancelar";
             this.btnCancelar.UseVisualStyleBackColor = true;
-            // Form
+            
             this.AutoScaleDimensions = new System.Drawing.SizeF(6F, 13F);
             this.AutoScaleMode = AutoScaleMode.Font;
             this.ClientSize = new System.Drawing.Size(420, 350);

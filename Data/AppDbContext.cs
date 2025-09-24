@@ -22,6 +22,9 @@ namespace ReservaCarrosApp.Data
             public DbSet<Administrador> Administradores { get; set; }
             public DbSet<Reserva> Reservas { get; set; }
             public DbSet<AuthUser> AuthUsers { get; set; }
-        }
+            public DbSet<Pago> Pagos { get; set; }
+
+
+        }   
     
 }
